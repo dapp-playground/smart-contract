@@ -10,6 +10,6 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "solc": "^0.4.17"
+    "solc": "^0.8.0"
   }
 }
